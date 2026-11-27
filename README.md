@@ -9,13 +9,13 @@
 　　　<br>
 <a href="https://github.com/zacharyace">A.</a> , <a href="https://github.com/C4RE-S1CKL0VE">S.</a> , <a href="https://github.com/ADelightfulNewDeath">K. </a> , <a href="https://github.com/BlackHunterShark">M. </a>
 　　<br>
-${\color{#68728e} Especially K., thanks to these guys very much, im being honest.}$
+$\color{#68728e}{\textsf{Especially K., thanks to these guys very much, im being honest.}}$
     <br>
-    $${\color{#7786a6} Thanks for being my friends, making my days better and ever.}$
+$\color{#7786a6}{\textsf{Thanks for being my friends, making my days better and ever.}}$
     <br>
-${\color{#7786a6} Although we r strangers now, but ure still my special friends, jst for me.}$
+$\color{#7786a6}{\textsf{Although we r strangers now, but ure still my special friends, jst for me.}}$
 　　<br>
-${\color{#9b9ba9} I regret what was i doing. I wanna ask u sth: What jst made us become like this?}$
+$\color{#9b9ba9}{\textsf{You left, but..i have a question: What jst made us to become like this?}}$
 　　<br>
 
   </details>
