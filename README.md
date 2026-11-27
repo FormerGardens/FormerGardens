@@ -5,17 +5,17 @@
 <tr>
 <td>
   <details>
-<summary>$\color{#8fb5e8}{\textsf{ㅤㅤㅤㅤㅤSpecial mentionsㅤㅤㅤㅤㅤ}}$</summary>
+<summary>$\color{#8fb5e8}{\textsf{ㅤㅤㅤ ₊˚Special mentions ୨୧ㅤㅤㅤㅤ}}$</summary>
 　　　<br>
- [K.](https://github.com/ADelightfulNewDeath) , [M.](https://github.com/BlackHunterShark) , [S.](https://github.com/C4RE-S1CKL0VE) , [A.](https://github.com/zacharyace)
+<a href="https://github.com/zacharyace">A.</a> , <a href="https://github.com/C4RE-S1CKL0VE">S.</a> , <a href="https://github.com/ADelightfulNewDeath">K. </a> , <a href="https://github.com/BlackHunterShark">M. </a>
 　　<br>
-$${\color{#68728e} Thanks to these guys very much, im being honest.}$$
+$${\color{#68728e} Especially K., thanks to these guys very much, im being honest.}$$
     <br>
-$${\color{#717170} Although we r strangers now, but ure still my special friends, jst for me.}$$
+    $${\color{#7786a6} Thanks for being my friends, making my days better and ever.}$$
+    <br>
+$${\color{#7786a6} Although we r strangers now, but ure still my special friends, jst for me.}$$
 　　<br>
-$${\color{#7786a6} Thanks for being my friends, i hope yall have a good day.}$$
-    <br>
-$${\color{#9b9ba9} But jst make sure we cant meet together anymore}$$
+$${\color{#9b9ba9} I regret what was i doing. I wanna ask u sth: What jst made us become like this?}$$
 　　<br>
 
   </details>
