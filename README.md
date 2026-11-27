@@ -7,7 +7,7 @@
   <details>
 <summary>$\color{#8fb5e8}{\textsf{ㅤㅤㅤㅤㅤSpecial mentionsㅤㅤㅤㅤㅤ}}$</summary>
 　　　<br>
-$${\color{#717170} [K.](https://github.com/ADelightfulNewDeath) , [M.](https://github.com/BlackHunterShark) , [S.](https://github.com/C4RE-S1CKL0VE) , [A.](https://github.com/zacharyace) }$$
+ [K.](https://github.com/ADelightfulNewDeath) , [M.](https://github.com/BlackHunterShark) , [S.](https://github.com/C4RE-S1CKL0VE) , [A.](https://github.com/zacharyace)
 　　<br>
 $${\color{#68728e} Thanks to these guys very much, im being honest.}$$
     <br>
