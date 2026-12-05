@@ -11,7 +11,7 @@
 　　<br>
 <a href="https://github.com/velsorianeveth"> Ken </a> $\color{#F5C75E}{\textsf{, as known as my sis. Youre my hole life..}}$
     <br>
-<a href="https://github.com/zyreniscool"> Zyren </a> $\color{	#B6C98E}{\textsf{, your words of comfort made me feel better !}}$
+<a href="https://github.com/zyreniscool"> Zyren </a> $\color{	#B6C98E}{\textsf{, your words of comfort made me feel better : ]…}}$
     <br>
 <a href="https://rentry.co/one_of_4rts_friends"> Oomfiies </a> $\color{}{\textsf{you made my life greater than ever!!}}$
 　　<br>
