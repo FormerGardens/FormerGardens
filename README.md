@@ -15,9 +15,10 @@
     <br>
 <a href="https://rentry.co/one_of_4rts_friends"> Oomfiies </a> $\color{}{\textsf{you made my life greater than ever!!}}$
 　　<br>
-<a href="https://github.com/BlackHunterShark"> M </a> , <a href="https://github.com/zacharyace"> A </a> , <a href="https://github.com/C4RE-S1CKL0VE"> S </a> $\color{#45649A}{\textsf{. Thank you for being parts of my friends, im waiting for your true apologies.}}$
+<a href="https://github.com/BlackHunterShark"> M </a> , <a href="https://github.com/zacharyace"> A </a> , <a href="https://github.com/C4RE-S1CKL0VE"> S </a> $\color{#45649A}{\textsf{. Thank you for being parts of my friends}}$
 　　<br>
-
+$\color{#45649A}{\textsf{,,, im waiting for your true apologies.
+}}$
   </details>
   </td>
   </tr>
