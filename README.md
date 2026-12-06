@@ -16,7 +16,7 @@
     <br>
 <a href="https://github.com/zyreniscool"> Zyren </a> $\color{	#B6C98E}{\textsf{, your words of comfort made me feel better,,}}$
     <br>
-<a href="https://rentry.co/one_of_4rts_friends"> Oomfiies </a> $\color{}{\textsf{you made my life greater than ever!!}}$
+<a href="https://rentry.co/one_of_4rts_friends"> Oomfiies </a> $\color{#79DDE3}{\textsf{you made my life greater than ever!!}}$
 　　<br>
 <a href="https://github.com/BlackHunterShark"> M </a> , <a href="https://github.com/zacharyace"> A </a> , <a href="https://github.com/C4RE-S1CKL0VE"> S </a> $\color{#45649A}{\textsf{. Thank you for being parts of my friends}}$
 　　<br>
