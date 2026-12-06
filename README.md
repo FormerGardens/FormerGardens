@@ -24,6 +24,8 @@ $\color{#45649A}{\textsf{,,, i forgive, but make sure youve apologized :] }}$
   <tr>
 <td>
 
+![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FFormerGardens&label=Nullscapers&labelColor=%230d1021&countColor=%23382d40&style=plastic)
+
   
 
 
