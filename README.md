@@ -7,7 +7,7 @@
 <tr>
 <td>
   <details>
-<summary>$\color{	#FFF0B5}{\textsf{ㅤㅤㅤ ₊˚Special mentions ୨୧ㅤㅤㅤㅤ}}$</summary>
+<summary>$\color{	#FFF0B5}{\textsf{ㅤㅤ ₊˚Special mentions ୨୧ㅤㅤㅤㅤ}}$</summary>
 　　<br>
 <a href="https://github.com/velsorianeveth"> Ken </a> $\color{#F5C75E}{\textsf{, as known as my sis. Youre my hole life..}}$
     <br>
