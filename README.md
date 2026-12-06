@@ -4,6 +4,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Indie+Flower&size=19&duration=3500&pause=900&color=A0CCD6&width=435&lines=Welcome+to+my+profile%2C+please+wait+till+it+repeat+again;Thank+you+for+visiting+my+readme%2C+rentry+links+2!;Inform+still+wip%2C+u+can+check+my+mentions+1st;Wait-+also+can+you+sign+my+ata%3F+It+helps+me+alot+!;Id+like+to+hear+ur+thoughts+abt+me%2C+im+honest;Please+read+my+1st+rentry+link%2C+because+uh...;It+helps+me+to+feel+more+comfortable+when+int;C%2Bh+always+enc+%28heavenly+welcomed%29%2C+dont+b+shy!;If+u+want+to+bmf%2C+you+jst+need+to+sign+ata;some+ppl+can+skip+this+1st+step%2C+and+then..;whisper+me+to+ask+for+bmf+%28kinda+slow+resp+sr%29;Welp!+Thanks+for+reading+this%2C+hv+a+nice+day+tho!)](https://git.io/typing-svg)
 
+![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FFormerGardens&label=Nullscapers&labelColor=%230d1021&countColor=%23382d40&style=plastic) 
+
+
 <tr>
 <td>
   <details>
@@ -23,8 +26,6 @@ $\color{#45649A}{\textsf{,,, i forgive, but make sure youve apologized :] }}$
   </tr>
   <tr>
 <td>
-
-![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FFormerGardens&label=Nullscapers&labelColor=%230d1021&countColor=%23382d40&style=plastic)
 
   
 
