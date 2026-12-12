@@ -20,7 +20,7 @@
 　　<br>
 <a href="https://github.com/BlackHunterShark"> M </a> , <a href="https://github.com/zacharyace"> A </a> , <a href="https://github.com/C4RE-S1CKL0VE"> S </a> $\color{#45649A}{\textsf{. Thank you for being parts of my friends}}$
 　　<br>
-$\color{#45649A}{\textsf{,,, i forgive, but make sure youve apologized :] }}$
+$\color{#45649A}{\textsf{,,, i forgive, but… can we talked once?}}$
   </details>
   </td>
   </tr>
